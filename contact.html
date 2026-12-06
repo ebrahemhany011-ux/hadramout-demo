@@ -98,6 +98,14 @@ ul.m .pr{color:#b0651f;font-weight:800;white-space:nowrap;font-size:14.5px}
 .lb:target{display:grid;animation:fade .25s ease-out both}
 .lb img{max-width:100%;max-height:84vh;border-radius:12px;animation:pop .3s ease-out both}
 .lb .x{position:absolute;top:8px;inset-inline-end:14px;color:#fff;text-decoration:none;font-size:30px;line-height:1}
+.branch{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0;scroll-margin-top:96px}
+.branch h3{margin:0 0 4px;font-size:17px;color:var(--b2)}
+.branch .ad{font-size:13.5px;margin:2px 0 4px;color:#3d2a1c}
+.branch .ml{font-size:12.5px;color:#8a3f12;font-weight:700;text-decoration:none}
+.branch .ph{font-size:13.5px;margin:8px 0 0}
+.branch .ph a{color:#8a3f12;text-decoration:none;font-weight:700}
+.branch .bts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.branch .bts .btn{padding:10px 16px;font-size:13.5px}
 /* footer */
 footer{background:#2b1206;color:#e8d6bd;font-size:12px;padding:24px 14px 104px;text-align:center;margin-top:26px}
 footer .fb{font-size:15px;font-weight:800;color:#fff;margin-bottom:6px}
@@ -117,28 +125,23 @@ footer p{margin:6px 0}
 @media (min-width:560px){.gal{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:56px}}
 </style>
 </head><body>
-<header class="top"><a class="brand" href="index.html">حضرموت<span>الباجور · المنوفية</span></a><nav class="nav"><a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a><a href="gallery.html">الصور</a><a href="contact.html" class="on" aria-current="page">اتصل بنا</a></nav></header>
-<div class="phead"><h1>اتصل بنا</h1><p>الطلب على واتساب أو تليفون · الفرع الوحيد في الباجور</p></div>
+<header class="top"><a class="brand" href="index.html">حضرموت<span>الباجور · سرس الليان</span></a><nav class="nav"><a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a><a href="gallery.html">الصور</a><a href="contact.html" class="on" aria-current="page">اتصل بنا</a></nav></header>
+<div class="phead"><h1>اتصل بنا</h1><p>فرعين · كل فرع بعنوانه ورقمه وواتسابه</p></div>
 <div class="wrap">
-<section class="sec"><h2>اطلب في خطوتين</h2>
-<p class="lead">ابعتلنا على واتساب الأصناف اللي عايزها، أو كلمنا على التليفون.</p>
-<div class="cta" style="justify-content:flex-start;margin:4px 0 10px;animation:none"><a class="btn wa" href="https://wa.me/201060111628?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA">اطلب على واتساب</a><a class="btn gold" href="tel:+201060111628">اتصل: 01060111628</a></div>
-</section>
-<section class="sec"><h2>بيانات المطعم</h2>
-<div class="card2">
-<div class="row"><span class="k">العنوان</span><span class="v">شارع النيلان، بجوار برنيتة زهران، الباجور – المنوفية<br><a href="https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D9%88%D8%B1%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%D8%A7%D9%86" target="_blank" rel="noopener">شوف المكان على الخريطة</a></span></div>
+<section class="sec" id="branches"><h2>الفروع</h2>
+<p class="lead">اختار فرعك واطلب منه على طول</p>
+<div class="branch" id="bagour"><h3>فرع الباجور</h3><p class="ad">الباجور بحري، السكة الجديدة، أمام بنك القاهرة</p><a class="ml" href="https://www.google.com/maps/place/30.43899631823451,31.03480554833147" target="_blank" rel="noopener">شوف المكان على الخريطة</a><p class="ph"><a href="tel:+201080240315">01080240315</a><br><a href="tel:+20483890141">0483890141</a></p><div class="bts"><a class="btn wa" href="https://wa.me/201080240315?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA">واتساب الباجور</a><a class="btn gold" href="tel:+201080240315">اتصل</a></div></div><div class="branch" id="sers"><h3>فرع سرس الليان</h3><p class="ad">شارع بورسعيد، جوار بنزينة زهران</p><a class="ml" href="https://www.google.com/maps/place/30.4359055,30.9758301" target="_blank" rel="noopener">شوف المكان على الخريطة</a><p class="ph"><a href="tel:+201060111628">01060111628</a><br><a href="tel:+201285963482">01285963482</a><br><a href="tel:+20483354893">0483354893</a></p><div class="bts"><a class="btn wa" href="https://wa.me/201060111628?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA">واتساب سرس الليان</a><a class="btn gold" href="tel:+201060111628">اتصل</a></div></div>
+<div class="card2" style="margin-top:10px">
 <div class="row"><span class="k">المواعيد</span><span class="v">يوميًا من 10 صباحًا لـ 12 منتصف الليل</span></div>
-<div class="row"><span class="k">واتساب</span><span class="v"><a href="https://wa.me/201060111628?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA">01060111628</a></span></div>
-<div class="row"><span class="k">تليفون</span><span class="v"><a href="tel:+201060111628">01060111628</a><br><a href="tel:+201285963482">01285963482</a><br><a href="tel:+20483354893">0483354893</a></span></div>
-<div class="row"><span class="k">فروع</span><span class="v">ليس لنا فروع أخرى — الفرع الوحيد في الباجور</span></div>
-</div></section>
+</div>
+</section>
 <section class="sec"><h2>المنيو</h2>
 <p class="lead">كل الأصناف والأسعار موجودة على صفحة المنيو.</p>
 <a class="btn gold" style="display:flex;justify-content:center" href="menu.html">افتح المنيو</a>
 </section>
 </div>
-<footer><div class="fb">مطعم حضرموت — الباجور</div><p>شارع النيلان، بجوار برنيتة زهران، الباجور – المنوفية</p><p><a href="tel:+201060111628">01060111628</a> · <a href="tel:+201285963482">01285963482</a> · <a href="tel:+20483354893">0483354893</a></p><p><a href="menu.html">المنيو</a> · <a href="gallery.html">الصور</a> · <a href="contact.html">اتصل بنا</a></p><p style="opacity:.7">الأسعار والأصناف من منيو المطعم المطبوع</p></footer>
-<a class="fab" href="https://wa.me/201060111628?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA">اطلب على واتساب</a>
+<footer><div class="fb">مطعم حضرموت</div><p><b>فرع الباجور</b> — الباجور بحري، السكة الجديدة، أمام بنك القاهرة<br><a href="tel:+201080240315">01080240315</a> · <a href="tel:+20483890141">0483890141</a></p><p><b>فرع سرس الليان</b> — شارع بورسعيد، جوار بنزينة زهران<br><a href="tel:+201060111628">01060111628</a> · <a href="tel:+201285963482">01285963482</a> · <a href="tel:+20483354893">0483354893</a></p><p><a href="menu.html">المنيو</a> · <a href="gallery.html">الصور</a> · <a href="contact.html">اتصل بنا</a></p><p style="opacity:.7">الأسعار والأصناف من منيو المطعم المطبوع</p></footer>
+<a class="fab" href="contact.html#branches">اطلب على واتساب</a>
 <script>document.documentElement.className+=' js';
 (function(){var h=document.querySelector('.top');
 function s(){var y=window.pageYOffset||document.documentElement.scrollTop;if(h)h.classList.toggle('sc',y>12)}
